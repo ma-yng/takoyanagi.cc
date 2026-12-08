@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // 静的アセットだけを配信する（Worker のコードは持たない）
+  "name": "takoyanagi-cc",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  },
+  "routes": [{ "pattern": "takoyanagi.cc", "custom_domain": true }]
+}
